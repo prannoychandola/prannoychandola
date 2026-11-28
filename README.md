@@ -52,7 +52,7 @@ Developed a research-assistance workflow that retrieves and organizes healthcare
 
 **Technologies:** Python · Sentence Transformers · Scikit-learn · Pandas · Semantic Scholar · arXiv
 
-### 🏛️ [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender) · [Live chatbot](https://government-scheme-recommender.onrender.com/)
+### 🏛️ [Live chatbot](https://government-scheme-recommender.onrender.com/) · [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender)
 
 Built and deployed a Flask chatbot that matches user needs to a curated catalogue of Indian government schemes. Transparent, rule-based recommendations explain the match and flag details for official verification.
 
