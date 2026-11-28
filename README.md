@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Prannoy Chandola</h1>
 
-<h3 align="center">AI & ML Student | Aspiring AI/ML Engineer | Applied Research</h3>
+<h3 align="center">AI & ML Student | Applied Research</h3>
 
 <p align="center">
 B.E. Computer Science & Engineering (Hons.) student specializing in AI & ML at Chandigarh University.<br/>
-Interested in NLP, LLMs, Generative AI, and building practical AI systems.
+Interested in NLP, LLMs, Generative AI, and building practical, reproducible AI systems.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@ Interested in NLP, LLMs, Generative AI, and building practical AI systems.
 
 ## 👨‍💻 About Me
 
-I’m an AI & ML specialization student at Chandigarh University, graduating in 2027. I enjoy developing machine learning pipelines and research workflows, and exploring how AI can help solve practical problems. I’m currently seeking opportunities to grow through AI/ML internships and applied research.
+I’m an AI & ML specialization student at Chandigarh University, graduating in 2027. I build machine learning pipelines, research tools, and data-driven applications, with a focus on reproducible evaluation and clear reporting of system limitations. I’m currently seeking opportunities in AI/ML engineering and applied research.
 
 ## 🎓 Education
 
@@ -34,21 +34,27 @@ B.E. Computer Science & Engineering (Hons.), AI & ML Specialization (IBM) · Exp
 
 ## 🚀 Featured Projects
 
+### 📈 [AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab) · [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/)
+
+Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style score in the documented split.
+
+**Technologies:** JavaScript · Node.js · HTML · CSS · Time-Series Evaluation
+
 ### 🔎 [ClaimScope](https://github.com/prannoychandola/claimscope)
 
-A local-first research prototype for retrieving scientific passages relevant to a claim. Includes BM25 and TF-IDF baselines evaluated on SciFact; evidence judgments are left to human reviewers.
+Built a local-first scientific evidence retrieval prototype that ranks passages relevant to a claim and leaves support or contradiction judgments to a human reviewer. On the SciFact development split (5,183 abstracts; 188 evidence-bearing claims), BM25 achieved Recall@5 of 0.872 and MRR@5 of 0.790. These are retrieval metrics, not claim-verification results.
 
 **Technologies:** Python · BM25 · TF-IDF · Information Retrieval
 
 ### 🤖 [Agentic AI Literature Analysis for Healthcare XAI](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research)
 
-A research-assistance workflow for retrieving and organizing healthcare explainable AI literature, analyzing themes, and surfacing potential research-gap hypotheses with evidence.
+Developed a research-assistance workflow that retrieves and organizes healthcare explainable AI literature, clusters themes, compares semantic embeddings with TF-IDF/SVD baselines, and surfaces evidence-linked potential research-gap hypotheses. The current case-study corpus contains 187 unique papers; clustering results are presented with evaluation and stability analyses.
 
-**Technologies:** Python · NLP · Sentence Transformers · Scikit-learn · Semantic Scholar · arXiv
+**Technologies:** Python · Sentence Transformers · Scikit-learn · Pandas · Semantic Scholar · arXiv
 
 ### 🏛️ [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender)
 
-A deployed Flask chatbot that guides users through a curated catalogue of Indian government schemes. Its transparent rule-based matching explains recommendations and flags details that need official verification.
+Built and deployed a Flask chatbot that matches user needs to a curated catalogue of Indian government schemes. Transparent, rule-based recommendations explain the match and flag details for official verification.
 
 **Technologies:** Python · Flask · CSV · HTML · CSS · JavaScript
 
@@ -56,15 +62,15 @@ A deployed Flask chatbot that guides users through a curated catalogue of Indian
 
 ### 🧠 [AI-Driven Early Mental Health Risk Detection](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research)
 
-A Random Forest pipeline for estimating potential mental health risk in students, with preprocessing, class balancing, cross-validation, and feature-importance analysis. The resume reports 87.6% accuracy and an 87.2% F1-score for the research implementation.
+Created a Random Forest pipeline for student survey data, including preprocessing, categorical encoding, class balancing, stratified five-fold evaluation, confusion-matrix reporting, and feature-importance analysis.
 
 **Technologies:** Python · Scikit-learn · Pandas · NumPy
 
-### ☀️ Dual-Axis Solar Tracker
+### ☀️ [Arduino Dual-Axis Solar Tracker](https://github.com/prannoychandola/arduino-dual-axis-solar-tracker)
 
-Programmed an Arduino board to detect the direction of sunlight and rotate a solar panel across two axes toward the brighter direction. The rotation logic compares light readings from different sides, then adjusts the panel’s horizontal and vertical orientation as the sunlight changes.
+Programmed an Arduino Uno to compare four directional light readings and adjust horizontal and vertical servo positions toward brighter light. Added a configurable deadband to reduce jitter and angle limits to constrain movement.
 
-**Repository:** [Arduino Dual-Axis Solar Tracker](https://github.com/prannoychandola/arduino-dual-axis-solar-tracker)
+**Technologies:** Arduino · C++ · Servo Control
 
 ## 📜 Certifications
 
