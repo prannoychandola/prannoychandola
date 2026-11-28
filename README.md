@@ -52,13 +52,11 @@ Developed a research-assistance workflow that retrieves and organizes healthcare
 
 **Technologies:** Python · Sentence Transformers · Scikit-learn · Pandas · Semantic Scholar · arXiv
 
-### 🏛️ [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender)
+### 🏛️ [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender) · [Live chatbot](https://government-scheme-recommender.onrender.com/)
 
 Built and deployed a Flask chatbot that matches user needs to a curated catalogue of Indian government schemes. Transparent, rule-based recommendations explain the match and flag details for official verification.
 
 **Technologies:** Python · Flask · CSV · HTML · CSS · JavaScript
-
-[🌐 Try the live chatbot](https://government-scheme-recommender.onrender.com/)
 
 ### 🧠 [AI-Driven Early Mental Health Risk Detection](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research)
 
