@@ -60,7 +60,7 @@ Built and deployed a Flask chatbot that matches user needs to a curated catalogu
 
 ### 🧠 [AI-Driven Early Mental Health Risk Detection](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research)
 
-Created a Random Forest pipeline for student survey data, including preprocessing, categorical encoding, class balancing, stratified five-fold evaluation, confusion-matrix reporting, and feature-importance analysis.
+Rebuilt an unsafe survey-classification workflow into a leakage-aware ML research prototype with explicit human-approved label schemas, fold-fitted preprocessing, and FastAPI inference. A synthetic-only demo verifies the software path; real mental-health results await approved labels.
 
 **Technologies:** Python · Scikit-learn · Pandas · NumPy
 
