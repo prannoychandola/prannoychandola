@@ -34,7 +34,7 @@ B.E. Computer Science & Engineering (Hons.), AI & ML Specialization (IBM) · Exp
 
 ## 🚀 Featured Projects
 
-### 🔎 [ClaimScope](https://github.com/prannoychandola/claimscope)
+### 🔎 [ClaimScope](https://github.com/prannoychandola/claimscope) · [Live demo](https://prannoychandola.github.io/claimscope/)
 
 Built a local-first scientific evidence retrieval prototype that ranks passages relevant to a claim and leaves support or contradiction judgments to a human reviewer. On the SciFact development split (5,183 abstracts; 188 evidence-bearing claims), BM25 achieved Recall@5 of 0.872 and MRR@5 of 0.790. These are retrieval metrics, not claim-verification results.
 
