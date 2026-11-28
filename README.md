@@ -34,17 +34,17 @@ B.E. Computer Science & Engineering (Hons.), AI & ML Specialization (IBM) · Exp
 
 ## 🚀 Featured Projects
 
-### 📈 [AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab) · [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/)
-
-Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style score in the documented split.
-
-**Technologies:** JavaScript · Node.js · HTML · CSS · Time-Series Evaluation
-
 ### 🔎 [ClaimScope](https://github.com/prannoychandola/claimscope)
 
 Built a local-first scientific evidence retrieval prototype that ranks passages relevant to a claim and leaves support or contradiction judgments to a human reviewer. On the SciFact development split (5,183 abstracts; 188 evidence-bearing claims), BM25 achieved Recall@5 of 0.872 and MRR@5 of 0.790. These are retrieval metrics, not claim-verification results.
 
 **Technologies:** Python · BM25 · TF-IDF · Information Retrieval
+
+### 📈 [AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab) · [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/)
+
+Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style score in the documented split.
+
+**Technologies:** JavaScript · Node.js · HTML · CSS · Time-Series Evaluation
 
 ### 🤖 [Agentic AI Literature Analysis for Healthcare XAI](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research)
 
