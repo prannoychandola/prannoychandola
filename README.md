@@ -4,7 +4,7 @@
 
 B.E. Computer Science & Engineering (Hons. with Research), AI & ML specialization (IBM), Chandigarh University · Expected 2027.
 
-I build reproducible machine-learning experiments, evidence-retrieval systems and end-to-end software applications. My portfolio emphasizes evaluation design, data provenance, tested APIs, transparent results and practical engineering trade-offs.
+I build applied AI/ML systems, reproducible evaluation pipelines and full-stack business applications. My portfolio emphasizes measurable outcomes, evidence provenance, tested APIs, reliable data workflows and practical engineering trade-offs.
 
 [LinkedIn](https://www.linkedin.com/in/prannoy-chandola-8a53b5366/) · [Email](mailto:prannoychandola2013@gmail.com) · [GitHub](https://github.com/prannoychandola)
 
@@ -12,9 +12,14 @@ I build reproducible machine-learning experiments, evidence-retrieval systems an
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
+| **[ScopeLedger](https://github.com/prannoychandola/ScopeLedger)** (private repository) | Contract-to-invoice revenue assurance: FastAPI, React/TypeScript, PostgreSQL, deterministic financial reconciliation, Isolation Forest, LangGraph, contract intelligence and audited review workflows | Private source · Request a technical walkthrough |
 | **[ClaimScope](https://github.com/prannoychandola/claimscope)** | Python information retrieval, BM25, dense embeddings, hybrid ranking, cross-encoder reranking, human evidence review | [Live demo](https://prannoychandola.github.io/claimscope/) · [Benchmark](https://github.com/prannoychandola/claimscope/blob/main/benchmarks/scifact-neural-dev-2026-11-28.md) |
 | **[AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab)** | Python streaming anomaly detectors, leakage-aware threshold selection, held-out evaluation, uncertainty and interactive dashboards | [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/) · [Python parity report](https://github.com/prannoychandola/anomalybench-lab/blob/main/results/python-parity-summary.json) |
 | **[Sarkari Saathi](https://github.com/prannoychandola/government-scheme-recommender)** | Full-stack Python/Flask web application, SQLite relational storage, REST APIs, browser-isolated CRUD workspace and responsive frontend | [Live application](https://government-scheme-recommender.onrender.com/) · [Architecture and API](https://github.com/prannoychandola/government-scheme-recommender#architecture) |
+
+### ScopeLedger — AI-assisted revenue assurance
+
+A working B2B product foundation for IT services and consulting firms that reconciles contract rates, approved work and invoices to identify evidence-linked billing discrepancies. It combines exact-cent deterministic rules, Isolation Forest anomaly ranking, TF-IDF retrieval, a bounded LangGraph investigation workflow and optional evidence-validated LLM contract extraction with mandatory human review. The FastAPI/React application includes PostgreSQL, Alembic migrations, tenant-scoped access, role separation, versioned snapshots, concurrent-write protection and audit history. **52 regression tests passed (one PostgreSQL-only skip), 20 PostgreSQL integration tests passed, and GitHub Actions, Chromium and Docker Compose restart/persistence checks passed.** The demonstration uses synthetic data; no client deployment, recovered revenue or live LLM validation is claimed. The repository is private; a technical walkthrough can be provided on request.
 
 ### ClaimScope — scientific evidence retrieval
 
@@ -38,11 +43,11 @@ A deployed Flask application for exploring **100 catalogue entries across 9 focu
 
 ## Technical skills
 
-- **Languages:** Python, SQL, JavaScript, C, C++
+- **Languages:** Python, SQL, JavaScript, TypeScript, C, C++
 - **AI/ML and evaluation:** scikit-learn, NumPy, pandas, Sentence Transformers, BM25, TF-IDF, clustering, model calibration, anomaly detection, reproducible validation
-- **Software and full stack:** Flask, FastAPI, SQLite, REST APIs, HTML, CSS, JavaScript, Docker, Gunicorn
+- **Software and full stack:** Flask, FastAPI, React, REST APIs, PostgreSQL, SQLite, SQLAlchemy, Alembic, HTML, CSS, Docker, Gunicorn, Prometheus
 - **Engineering tools:** Git, GitHub Actions, pytest, unittest, Playwright, VS Code, Jupyter Notebook, Linux, Windows
-- **Areas of interest:** Generative AI, LLMs, NLP, agentic workflows, explainable AI and responsible ML systems
+- **AI applications:** LangGraph, structured LLM outputs, evidence retrieval, NLP, explainable AI and responsible ML systems
 
 ## Certifications and leadership
 
