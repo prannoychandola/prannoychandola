@@ -40,11 +40,15 @@ Built a local-first scientific evidence retrieval prototype that ranks passages 
 
 **Technologies:** Python · BM25 · TF-IDF · MiniLM · RRF · CrossEncoder
 
+[Benchmark methodology and results](https://github.com/prannoychandola/claimscope/blob/main/benchmarks/scifact-neural-dev-2026-11-28.md) · [Automated checks](https://github.com/prannoychandola/claimscope/actions)
+
 ### 📈 [AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab) · [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/)
 
 Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style standard score (23.51), 51.2% event recall and 0.0046 point-level F1 on that split. The low point-level F1 is an important limitation; event and point metrics measure different outcomes.
 
 **Technologies:** JavaScript · Node.js · HTML · CSS · Time-Series Evaluation
+
+[Held-out benchmark report](https://github.com/prannoychandola/anomalybench-lab/blob/main/results/nab-v1.1-report.json) · [Automated checks](https://github.com/prannoychandola/anomalybench-lab/actions)
 
 ### 🤖 [Agentic AI Literature Analysis for Healthcare XAI](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research)
 
@@ -52,11 +56,15 @@ Developed a research-assistance workflow that retrieves and organizes healthcare
 
 **Technologies:** Python · Sentence Transformers · Scikit-learn · Pandas · Semantic Scholar · arXiv
 
+[Research methodology](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research/blob/main/docs/methodology.md) · [Automated checks](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research/actions)
+
 ### 🏛️ [Live chatbot](https://government-scheme-recommender.onrender.com/) · [Government Scheme Recommender Chatbot](https://github.com/prannoychandola/government-scheme-recommender)
 
 Built and deployed a Flask chatbot that matches user needs to a curated catalogue of Indian government schemes. Transparent, rule-based recommendations explain the match and flag details for official verification.
 
 **Technologies:** Python · Flask · CSV · HTML · CSS · JavaScript
+
+[Automated checks](https://github.com/prannoychandola/government-scheme-recommender/actions)
 
 ### 🧠 [AI-Driven Early Mental Health Risk Detection](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research)
 
@@ -64,11 +72,15 @@ A leakage-aware survey-classification research prototype with explicit human-app
 
 **Technologies:** Python · Scikit-learn · Pandas · NumPy · FastAPI
 
+[Labeling guidelines](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research/blob/main/LABELING_GUIDELINES.md) · [Automated checks](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research/actions)
+
 ### ☀️ [Arduino Dual-Axis Solar Tracker](https://github.com/prannoychandola/arduino-dual-axis-solar-tracker)
 
 Programmed an Arduino Uno to compare four directional light readings and adjust horizontal and vertical servo positions toward brighter light. Added a configurable deadband to reduce jitter and angle limits to constrain movement.
 
 **Technologies:** Arduino · C++ · Servo Control
+
+[Host tests and firmware build checks](https://github.com/prannoychandola/arduino-dual-axis-solar-tracker/actions)
 
 ## 📜 Certifications
 
