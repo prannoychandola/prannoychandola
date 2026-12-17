@@ -36,19 +36,19 @@ B.E. Computer Science & Engineering (Hons.), AI & ML Specialization (IBM) · Exp
 
 ### 🔎 [ClaimScope](https://github.com/prannoychandola/claimscope) · [Live demo](https://prannoychandola.github.io/claimscope/)
 
-Built a local-first scientific evidence retrieval prototype that ranks passages relevant to a claim and leaves support or contradiction judgments to a human reviewer. On the SciFact development split (5,183 abstracts; 188 evidence-bearing claims), BM25 achieved Recall@5 of 0.872 and MRR@5 of 0.790. These are retrieval metrics, not claim-verification results.
+Built a local-first scientific evidence retrieval prototype that ranks passages relevant to a claim and leaves support or contradiction judgments to a human reviewer. On the [SciFact development benchmark](https://github.com/prannoychandola/claimscope/blob/main/benchmarks/scifact-neural-dev-2026-11-28.md) (5,183 abstracts; 188 evidence-bearing claims), BM25 achieved Recall@5 of 0.872; RRF with cross-encoder reranking achieved 0.928 and MRR@5 of 0.847, with mean CPU query latency of 8.30 seconds. These are development-set retrieval metrics, not claim-verification results.
 
-**Technologies:** Python · BM25 · TF-IDF · Information Retrieval
+**Technologies:** Python · BM25 · TF-IDF · MiniLM · RRF · CrossEncoder
 
 ### 📈 [AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab) · [Live dashboard](https://prannoychandola.github.io/anomalybench-lab/)
 
-Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style score in the documented split.
+Built a reproducible benchmark and interactive dashboard for streaming anomaly detection on NAB v1.1. Compared rolling robust z-score, adaptive EWMA residual, and seasonal residual detectors using thresholds selected on development data and held fixed for a 43-series held-out evaluation (365,558 observations). The adaptive EWMA baseline achieved the best NAB-style standard score (23.51), 51.2% event recall and 0.0046 point-level F1 on that split. The low point-level F1 is an important limitation; event and point metrics measure different outcomes.
 
 **Technologies:** JavaScript · Node.js · HTML · CSS · Time-Series Evaluation
 
 ### 🤖 [Agentic AI Literature Analysis for Healthcare XAI](https://github.com/prannoychandola/agentic-ai-literature-analysis-healthcare-xai-research)
 
-Developed a research-assistance workflow that retrieves and organizes healthcare explainable AI literature, clusters themes, compares semantic embeddings with TF-IDF/SVD baselines, and surfaces evidence-linked potential research-gap hypotheses. The current case-study corpus contains 187 unique papers; clustering results are presented with evaluation and stability analyses.
+Developed a research-assistance workflow that retrieves and organizes healthcare explainable AI literature, clusters themes, compares semantic embeddings with TF-IDF/SVD baselines, and surfaces evidence-linked potential research-gap hypotheses. The current case-study corpus contains 187 unique papers; 175 papers have abstracts. The best embedding silhouette of 0.0654 indicates weak global separation, so the workflow presents evidence-linked hypotheses rather than definitive research findings.
 
 **Technologies:** Python · Sentence Transformers · Scikit-learn · Pandas · Semantic Scholar · arXiv
 
@@ -60,9 +60,9 @@ Built and deployed a Flask chatbot that matches user needs to a curated catalogu
 
 ### 🧠 [AI-Driven Early Mental Health Risk Detection](https://github.com/prannoychandola/ai-driven-early-mental-health-risk-detection-in-students-research)
 
-Rebuilt an unsafe survey-classification workflow into a leakage-aware ML research prototype with explicit human-approved label schemas, fold-fitted preprocessing, and FastAPI inference. A synthetic-only demo verifies the software path; real mental-health results await approved labels.
+A leakage-aware survey-classification research prototype with explicit human-approved label schemas, fold-fitted preprocessing, and FastAPI inference. A synthetic-only demo verifies the software path; real mental-health results await approved labels.
 
-**Technologies:** Python · Scikit-learn · Pandas · NumPy
+**Technologies:** Python · Scikit-learn · Pandas · NumPy · FastAPI
 
 ### ☀️ [Arduino Dual-Axis Solar Tracker](https://github.com/prannoychandola/arduino-dual-axis-solar-tracker)
 
