@@ -12,10 +12,15 @@ I build applied AI/ML systems, reproducible evaluation pipelines and full-stack 
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
+| **[FreshFlow AI](https://github.com/prannoychandola/FreshFlow-AI)** | Stockout-aware demand recovery, PyTorch temporal quantile forecasting, calibrated uncertainty, held-out evaluation, shelf-life-aware constrained replenishment, FastAPI and browser-native inference | [Interactive live demo](https://prannoychandola.github.io/FreshFlow-AI/demo/) · [Results and reproducibility](https://github.com/prannoychandola/FreshFlow-AI#empirical-results--v2) |
 | **[ScopeLedger](https://github.com/prannoychandola/ScopeLedger)** | Contract-to-invoice revenue assurance: FastAPI, React/TypeScript, PostgreSQL, deterministic financial reconciliation, Isolation Forest, LangGraph, contract intelligence and audited review workflows | [Live full-stack sandbox](https://scopeledger-demo.onrender.com/) · [Instant static demo](https://prannoychandola.github.io/ScopeLedger/) · [Source and setup guide](https://github.com/prannoychandola/ScopeLedger) · [Verification](https://github.com/prannoychandola/ScopeLedger/blob/main/docs/V2-VERIFICATION.md) |
 | **[ClaimScope](https://github.com/prannoychandola/claimscope)** | Python information retrieval, BM25, dense embeddings, hybrid ranking, cross-encoder reranking, human evidence review | [Live SciFact retrieval](https://claimscope-live.onrender.com/) · [Instant static fallback](https://prannoychandola.github.io/claimscope/) · [Benchmark](https://github.com/prannoychandola/claimscope/blob/main/benchmarks/scifact-neural-dev-2026-11-28.md) |
 | **[AnomalyBench Lab](https://github.com/prannoychandola/anomalybench-lab)** | Python streaming anomaly detectors, leakage-aware threshold selection, held-out evaluation, uncertainty and interactive dashboards | [Live Python dashboard](https://anomalybench-live.onrender.com/) · [Instant static fallback](https://prannoychandola.github.io/anomalybench-lab/) · [Python parity report](https://github.com/prannoychandola/anomalybench-lab/blob/main/results/python-parity-summary.json) |
 | **[Sarkari Saathi](https://github.com/prannoychandola/government-scheme-recommender)** | Full-stack Python/Flask web application, SQLite relational storage, REST APIs, browser-isolated CRUD workspace and responsive frontend | [Live Flask + SQLite application](https://government-scheme-recommender.onrender.com/) · [Instant static fallback](https://prannoychandola.github.io/government-scheme-recommender/) · [Architecture and API](https://github.com/prannoychandola/government-scheme-recommender#architecture) |
+
+### FreshFlow AI — probabilistic fresh-food demand and replenishment
+
+A research-backed AI/ML decision-support system using real, anonymized FreshRetailNet-50K data (465,600 daily records, 3,600 development series and 1,200 new held-out series). The selected causal PyTorch temporal CNN reached **30.28% WAPE vs 33.22% rolling mean** over 5,007 fully observable day-ahead targets, with **80.23% interval coverage at 80% nominal**. Stockout recovery, seven-horizon quantiles, age-bucket inventory optimization and independent FEFO replay are included. Quantile order-up-to had the lowest modeled cost (802.25 vs 977.11 rolling mean); stochastic LP was not superior under the fixed scenario. The [live GitHub Pages demo](https://prannoychandola.github.io/FreshFlow-AI/demo/) executes actual frozen-model inference and the constrained planner locally for 24 pre-evaluation-selected anonymized series; the Python API supports all 1,200 locally. **52 Python tests, browser parity, desktop/mobile smoke and GitHub Actions passed.** No live retailer trial, POS integration or actual commercial savings claimed.
 
 ### ScopeLedger — AI-assisted revenue assurance
 
@@ -44,7 +49,7 @@ A deployed Flask application for exploring **100 catalogue entries across 9 focu
 ## Technical skills
 
 - **Languages:** Python, SQL, JavaScript, TypeScript, C, C++
-- **AI/ML and evaluation:** scikit-learn, NumPy, pandas, Sentence Transformers, BM25, TF-IDF, clustering, model calibration, anomaly detection, reproducible validation
+- **AI/ML and evaluation:** PyTorch, scikit-learn, SciPy, NumPy, pandas, Sentence Transformers, BM25, TF-IDF, time-series forecasting, quantile regression, constrained optimization, model calibration, anomaly detection, reproducible validation
 - **Software and full stack:** Flask, FastAPI, React, REST APIs, PostgreSQL, SQLite, SQLAlchemy, Alembic, HTML, CSS, Docker, Gunicorn, Prometheus
 - **Engineering tools:** Git, GitHub Actions, pytest, unittest, Playwright, VS Code, Jupyter Notebook, Linux, Windows
 - **AI applications:** LangGraph, structured LLM outputs, evidence retrieval, NLP, explainable AI and responsible ML systems
